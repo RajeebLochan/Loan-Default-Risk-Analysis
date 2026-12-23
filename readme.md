@@ -68,30 +68,30 @@ This report presents a comprehensive analysis of loan default patterns across va
 ## Key Findings
 
 ### 1. Credit Score Impact
-- **Median loan amounts decrease linearly with credit score deterioration**
+- **Median loan amounts barely change across credit score categories (about $127K-$128K)**
   - High Credit Score: $127,149
   - Medium Credit Score: $127,764
-  - Low Credit Score: $127,515
-  - Very Low Credit Score: $125,515
+  - Low Credit Score: $128,397
+  - Very Low Credit Score: $127,515
 
 ### 2. Employment Type Risk Profile
 Default rates by employment type reveal significant variations:
-- **Unemployed**: 3.33% (highest risk)
+- **Unemployed**: 3.39% (highest risk)
 - **Full-time**: 2.36% (lowest risk)
-- **Part-time**: 2.86%
-- **Self-employed**: 3.01%
+- **Part-time**: 3.01%
+- **Self-employed**: 2.86%
 
 ### 3. Educational Segmentation
 Loan distribution by education level:
-- **Bachelor's Degree**: 64,396 loans (highest volume)
-- **High School**: 52,903 loans
+- **Bachelor's Degree**: 64,366 loans (highest volume)
+- **High School**: 63,903 loans
 - **Master's Degree**: 63,541 loans
 - **PhD**: 63,537 loans
 
 ### 4. Temporal Trends
 Year-over-year analysis reveals:
-- **2015**: Peak default rate at 11.75%
-- **2017**: Lowest default rate at 11.50%
+- **2016**: Peak default rate at 11.748%
+- **2014**: Lowest default rate at 11.502% (2017 close behind at 11.504%)
 - **2018**: Recovery with 11.595% default rate
 
 ## Detailed Analysis
@@ -102,10 +102,10 @@ Year-over-year analysis reveals:
 
 #### Age Group Analysis
 Average loan amounts by age segment:
-- **Adults (18-35)**: $127,901
-- **Middle Age Adults (36-50)**: $127,459
-- **Senior Citizens (51-65)**: $127,355
-- **Teenagers (<18)**: $126,674
+- **Adults (20-39)**: $127,901
+- **Middle Age Adults (40-59)**: $127,459
+- **Senior Citizens (60-69)**: $127,355
+- **Teen (18-19)**: $126,674
 
 The inverse relationship between age and loan amount suggests younger borrowers receive slightly higher loan amounts, possibly due to longer repayment horizons.
 
@@ -120,34 +120,34 @@ Analysis indicates minimal variation in average loan amounts across marital stat
 The DTI ratio serves as a critical risk indicator, with higher ratios correlating with increased default probability. Implementation of DTI thresholds in underwriting processes recommended.
 
 #### Income Bracket Distribution
-- **High Income (>$75,000)**: $5 billion total exposure
-- **Medium Income ($40,000-$75,000)**: $7 billion total exposure  
-- **Low Income (<$40,000)**: $4 billion total exposure
+- **High Income (>$60,000)**: $22 billion total exposure
+- **Medium Income ($30,000-$60,000)**: $7 billion total exposure  
+- **Low Income (<$30,000)**: $4 billion total exposure
 
 ### Loan Purpose Segmentation
 Primary loan purposes identified:
 - **Home Purchase**: $6,545M (largest segment)
-- **Business**: $5,222M
+- **Business**: $6,522M
 - **Education**: $6,511M
-- **Auto**: $4,501M
+- **Auto**: $6,501M
 - **Other**: $6,498M
 
 ## Risk Metrics
 
 ### Portfolio Risk Indicators
 1. **Overall Default Rate**: 11.6% (2018)
-2. **Average Loan Amount**: $127,432
+2. **Average Loan Amount**: $127,579
 3. **Credit Score Distribution**: Balanced across risk categories
-4. **Employment Stability**: 78% full-time employed borrowers
+4. **Employment Mix**: 25% full-time employed borrowers (the four employment types are near-equal in size)
 
 ### Year-over-Year Performance Metrics
 | Year | YoY Loan Amount Change | YoY Default Change | Total Volume |
 |------|------------------------|-------------------|--------------|
-| 2014 | -1.53% | -2.7% | - |
-| 2015 | +130.07% | +3.7% | - |
-| 2016 | -0.10% | +0.8% | - |
-| 2017 | -108.44% | -2.4% | - |
-| 2018 | +172.88% | +1.9% | - |
+| 2014 | -1.53% | -2.6% | - |
+| 2015 | +1.30% | +2.7% | - |
+| 2016 | -0.01% | +0.8% | - |
+| 2017 | -1.08% | -2.8% | - |
+| 2018 | +1.73% | +1.9% | - |
 
 ## Recommendations
 
